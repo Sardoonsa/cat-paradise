@@ -1,0 +1,371 @@
+/* ~~*~~ Ashley's Cat Paradise Stylesheet ~~*~~ */
+/* Best viewed in IE6 at 800x600 lol */
+
+body {
+  background-color: #ffccff;
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 20px,
+    rgba(255, 182, 193, 0.3) 20px,
+    rgba(255, 182, 193, 0.3) 40px
+  );
+  font-family: "Comic Sans MS", "Trebuchet MS", Arial, sans-serif;
+  font-size: 13px;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* MARQUEE */
+.marquee-top {
+  background-color: #9900cc;
+  color: #ffff00;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 5px 0;
+  border-bottom: 3px solid #ff00ff;
+}
+
+/* SITE TITLE */
+.site-title {
+  font-family: "Comic Sans MS", cursive;
+  font-size: 32px;
+  font-weight: bold;
+  color: #9900cc;
+  text-shadow: 3px 3px 0px #ff69b4, -1px -1px 0px #cc00ff;
+  padding: 15px 0 5px 0;
+  letter-spacing: 2px;
+}
+
+.site-subtitle {
+  font-size: 14px;
+  color: #cc0066;
+  font-weight: bold;
+  padding-bottom: 10px;
+}
+
+/* BLINK EFFECT */
+.blink {
+  animation: blink-animation 1s steps(2, start) infinite;
+  color: #ff0000;
+  font-weight: bold;
+}
+
+@keyframes blink-animation {
+  to { visibility: hidden; }
+}
+
+/* HIT COUNTER */
+.hit-counter {
+  background-color: #000080;
+  color: #00ff00;
+  font-family: "Courier New", monospace;
+  font-size: 12px;
+  display: inline-block;
+  padding: 5px 15px;
+  border: 3px inset #0000ff;
+  margin: 5px 0 10px 0;
+}
+
+.counter {
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #00ff00;
+}
+
+/* NAVBAR */
+.navbar {
+  background: linear-gradient(to bottom, #cc00ff, #9900cc);
+  text-align: center;
+  padding: 8px;
+  border-top: 3px solid #ff00ff;
+  border-bottom: 3px solid #ff00ff;
+  margin-bottom: 10px;
+}
+
+.nav-link {
+  color: #ffff00;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 0 8px;
+}
+
+.nav-link:hover {
+  color: #ff69b4;
+  text-decoration: underline;
+}
+
+/* SIDEBARS */
+.sidebar {
+  vertical-align: top;
+}
+
+.sidebar-box {
+  background-color: #ffe6ff;
+  border: 2px solid #cc00ff;
+  padding: 8px;
+  margin-bottom: 5px;
+}
+
+.sidebar-title {
+  background-color: #9900cc;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 12px;
+  text-align: center;
+  padding: 3px;
+  margin: -8px -8px 8px -8px;
+}
+
+.sidebar-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-links li {
+  border-bottom: 1px dotted #cc00ff;
+  padding: 3px 0;
+}
+
+.sidebar-links li a {
+  color: #9900cc;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.sidebar-links li a:hover {
+  color: #ff0066;
+  text-decoration: underline;
+}
+
+.award-badge {
+  background: linear-gradient(135deg, #ffd700, #ffaa00);
+  border: 2px solid #cc8800;
+  color: #4a2a00;
+  font-size: 11px;
+  font-weight: bold;
+  text-align: center;
+  padding: 5px;
+  display: inline-block;
+  width: 90px;
+}
+
+.music-player {
+  background-color: #000;
+  color: #00ff00;
+  font-family: "Courier New", monospace;
+  font-size: 10px;
+  padding: 4px;
+  border: 1px inset #333;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  background-color: rgba(255, 255, 255, 0.85);
+  border: 2px solid #cc00ff;
+  padding: 10px;
+}
+
+.welcome-box {
+  background: linear-gradient(135deg, #fff0ff, #ffe6ff);
+  border: 3px double #9900cc;
+  padding: 15px;
+  text-align: center;
+}
+
+.section-box {
+  background-color: #fff9ff;
+  border: 2px solid #cc00ff;
+  padding: 12px;
+}
+
+.purple-box {
+  background-color: #f0e6ff;
+  border-color: #6600cc;
+}
+
+.pink-box {
+  background-color: #fff0f5;
+  border-color: #ff69b4;
+}
+
+.section-title {
+  background: linear-gradient(to right, #9900cc, #cc0066, #9900cc);
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 14px;
+  text-align: center;
+  padding: 6px;
+  margin: -12px -12px 12px -12px;
+  letter-spacing: 1px;
+}
+
+.sparkle-text {
+  color: #9900cc;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* LISTS */
+.styled-list {
+  line-height: 2;
+  color: #333;
+}
+
+.styled-list li {
+  border-bottom: 1px dotted #cc99ff;
+  padding: 4px 0;
+}
+
+/* FACT BOXES */
+.fact-box {
+  background-color: #f0e6ff;
+  border: 1px solid #cc00ff;
+  font-size: 12px;
+  vertical-align: top;
+}
+
+/* GALLERY */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+.gallery-item {
+  background-color: #fff0ff;
+  border: 2px solid #cc00ff;
+  padding: 10px;
+  text-align: center;
+  width: 110px;
+}
+
+.cat-emoji-big {
+  font-size: 50px;
+  display: block;
+}
+
+.photo-caption {
+  font-size: 11px;
+  color: #9900cc;
+  margin-top: 5px;
+}
+
+/* CAT PROFILES */
+.cat-name {
+  color: #9900cc;
+  font-size: 16px;
+  text-decoration: underline;
+}
+
+/* QUIZ */
+.quiz-question {
+  background-color: #fff0ff;
+  border-left: 4px solid #9900cc;
+  padding: 10px;
+  margin-bottom: 10px;
+  line-height: 2;
+}
+
+.quiz-button {
+  background: linear-gradient(to bottom, #cc00ff, #9900cc);
+  color: #ffffff;
+  font-family: "Comic Sans MS", cursive;
+  font-size: 14px;
+  font-weight: bold;
+  border: 3px outset #ff00ff;
+  padding: 8px 20px;
+  cursor: pointer;
+}
+
+.quiz-button:hover {
+  background: linear-gradient(to bottom, #dd22ff, #aa00dd);
+}
+
+.quiz-button:active {
+  border-style: inset;
+}
+
+/* POEM */
+.poem {
+  background-color: #fff9ff;
+  border: 1px dashed #9900cc;
+  padding: 20px;
+  text-align: center;
+  line-height: 2;
+  font-size: 13px;
+  color: #660066;
+}
+
+/* GUESTBOOK */
+.guestbook-entry {
+  background-color: #fff0ff;
+  border: 1px solid #ff99cc;
+  border-left: 4px solid #cc0066;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+
+.sign-form {
+  background-color: #fff9ff;
+  border: 1px dashed #cc00ff;
+  padding: 15px;
+}
+
+.form-input {
+  font-family: "Comic Sans MS", cursive;
+  font-size: 12px;
+  border: 2px inset #9900cc;
+  padding: 3px;
+  width: 200px;
+}
+
+.form-textarea {
+  font-family: "Comic Sans MS", cursive;
+  font-size: 12px;
+  border: 2px inset #9900cc;
+  padding: 5px;
+  width: 100%;
+  height: 80px;
+  margin-top: 5px;
+}
+
+/* FOOTER */
+.footer {
+  background: linear-gradient(to bottom, #9900cc, #660099);
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 10px;
+  border-top: 4px solid #ff00ff;
+}
+
+.footer a {
+  color: #ffff00;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #ff69b4;
+  text-decoration: underline;
+}
+
+/* LINKS */
+a {
+  color: #9900cc;
+}
+
+a:visited {
+  color: #660066;
+}
+
+a:hover {
+  color: #ff0066;
+}
